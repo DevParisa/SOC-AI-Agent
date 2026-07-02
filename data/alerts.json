@@ -1,0 +1,17 @@
+{
+  "alert_id": "splunk-983472",
+  "source": "splunk",
+  "alert_type": "multiple_failed_logins",
+  "severity": "medium",
+  "timestamp": "2026-06-09T09:44:00Z",
+  "entity": {
+    "user": "jdoe",
+    "host": "workstation-22",
+    "ip": "185.220.101.1"
+  },
+  "event_data": {
+    "failed_attempts": 5,
+    "time_window_minutes": 15,
+    "target_system": "vpn"
+  }
+}

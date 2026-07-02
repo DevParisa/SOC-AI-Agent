@@ -1,0 +1,112 @@
+[
+  {
+    "timestamp": "2026-06-09T08:15:22Z",
+    "event_id": "SEC-401",
+    "log_type": "authentication",
+    "user": "asmith",
+    "ip": "192.168.1.104",
+    "status": "success",
+    "target_system": "workstation-04",
+    "message": "User login successful via local active directory domain."
+  },
+  {
+    "timestamp": "2026-06-09T09:30:10Z",
+    "event_id": "SEC-402",
+    "log_type": "authentication",
+    "user": "jdoe",
+    "ip": "185.220.101.1",
+    "status": "failed",
+    "target_system": "vpn",
+    "message": "Authentication failure: invalid user password provided."
+  },
+  {
+    "timestamp": "2026-06-09T09:32:45Z",
+    "event_id": "SEC-402",
+    "log_type": "authentication",
+    "user": "jdoe",
+    "ip": "185.220.101.1",
+    "status": "failed",
+    "target_system": "vpn",
+    "message": "Authentication failure: invalid user password provided."
+  },
+  {
+    "timestamp": "2026-06-09T09:35:12Z",
+    "event_id": "SEC-405",
+    "log_type": "firewall",
+    "user": "unknown",
+    "ip": "45.122.3.90",
+    "status": "denied",
+    "target_system": "edge-firewall",
+    "message": "Inbound connection dropped: port scanning behavior detected on Port 22."
+  },
+  {
+    "timestamp": "2026-06-09T09:38:19Z",
+    "event_id": "SEC-402",
+    "log_type": "authentication",
+    "user": "jdoe",
+    "ip": "185.220.101.1",
+    "status": "failed",
+    "target_system": "vpn",
+    "message": "Authentication failure: invalid user password provided."
+  },
+  {
+    "timestamp": "2026-06-09T09:41:02Z",
+    "event_id": "SEC-402",
+    "log_type": "authentication",
+    "user": "jdoe",
+    "ip": "185.220.101.1",
+    "status": "failed",
+    "target_system": "vpn",
+    "message": "Authentication failure: invalid user password provided."
+  },
+  {
+    "timestamp": "2026-06-09T09:43:55Z",
+    "event_id": "SEC-402",
+    "log_type": "authentication",
+    "user": "jdoe",
+    "ip": "185.220.101.1",
+    "status": "failed",
+    "target_system": "vpn",
+    "message": "Authentication failure: invalid user password provided."
+  },
+  {
+    "timestamp": "2026-06-09T09:45:10Z",
+    "event_id": "SEC-401",
+    "log_type": "authentication",
+    "user": "mrossi",
+    "ip": "192.168.1.112",
+    "status": "success",
+    "target_system": "workstation-18",
+    "message": "User login successful via local active directory domain."
+  },
+  {
+    "timestamp": "2026-06-09T09:46:12Z",
+    "event_id": "SEC-402",
+    "log_type": "authentication",
+    "user": "jdoe",
+    "ip": "185.220.101.1",
+    "status": "failed",
+    "target_system": "vpn",
+    "message": "Authentication failure: invalid user password provided."
+  },
+  {
+    "timestamp": "2026-06-09T09:48:30Z",
+    "event_id": "SEC-400",
+    "log_type": "authentication",
+    "user": "jdoe",
+    "ip": "185.220.101.1",
+    "status": "success",
+    "target_system": "vpn",
+    "message": "Authentication successful: user session initiated via VPN gateway."
+  },
+  {
+    "timestamp": "2026-06-09T09:50:00Z",
+    "event_id": "SEC-405",
+    "log_type": "firewall",
+    "user": "unknown",
+    "ip": "192.168.1.1",
+    "status": "allowed",
+    "target_system": "internal-router",
+    "message": "Standard NTP time synchronization packet permitted."
+  }
+]

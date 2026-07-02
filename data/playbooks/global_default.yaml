@@ -1,0 +1,5 @@
+instructions: |
+  1. Identify the core entity types present in this raw alert payload (IPs, Hosts, Users).
+  2. Use available enrichment tools to collect foundational reputation data on those entities.
+  3. Assess the likelihood of an active attack based purely on the collected evidence.
+  4. Flag this incident as "Inconclusive - Missing Specific Playbook Mapping" and assign to a human analyst.

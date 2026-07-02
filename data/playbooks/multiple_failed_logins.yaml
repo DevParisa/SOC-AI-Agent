@@ -1,0 +1,9 @@
+
+name: "Multiple Failed Logins Playbook"
+alert_type: "multiple_failed_logins"
+instructions: |
+  1. Carefully analyze the 'entity' block to extract the target user and host.
+  2. Use the 'check_ip_reputation' tool on the source IP to determine if it belongs to a malicious proxy or Tor exit node.
+  3. Evaluate the 'failed_attempts' count relative to the 'time_window_minutes'.
+  4. Query authentication logs for the source IP and username to check if any login attempts resulted in SUCCESS status. If a successful login is found, escalate immediately to CRITICAL.
+  5. If the IP is confirmed malicious and attempts are high, recommend temporary account lockdown.
